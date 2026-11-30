@@ -1,0 +1,27 @@
+{
+  "name": "4PX",
+  "courier_code": "fourpx",
+  "tracking_numbers": [
+    {
+      "name": "FourPX Express",
+      "id": "fourpx_express",
+      "tracking_url": "https://track.4px.com/#/result/0/%s",
+      "regex": [
+        "\\s*4\\s*P\\s*X\\s*(?<SerialNumber>([0-9]\\s*){13})(?<CountryCode>([A-Z]\\s*){2})\\s*"
+      ],
+      "validation": {},
+      "test_numbers": {
+        "valid": [
+          "4PX3000000000001CN",
+          "4PX3001234567890CN",
+          " 4 P X 3 0 0 1 2 3 4 5 6 7 8 9 0 C N "
+        ],
+        "invalid": [
+          "4PX300123456789CN",
+          "4PX30012345678901CN",
+          "4PX300123456789012"
+        ]
+      }
+    }
+  ]
+}
