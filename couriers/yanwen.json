@@ -1,0 +1,25 @@
+{
+  "name": "Yanwen Express",
+  "courier_code": "yanwen",
+  "tracking_numbers": [
+    {
+      "name": "Yanwen Express",
+      "id": "yanwen",
+      "tracking_url": "https://www.yanwenexpress.com/tracking.html?label=%s",
+      "regex": [
+        "\\s*Y\\s*W\\s*E\\s*(?<SerialNumber>([0-9]\\s*){14})\\s*"
+      ],
+      "validation": {},
+      "test_numbers": {
+        "valid": [
+          "YWE00000000000001",
+          "YWE00001234567890",
+          " Y W E 0 0 0 0 1 2 3 4 5 6 7 8 9 0 "
+        ],
+        "invalid": [
+          "YWE0000123456789"
+        ]
+      }
+    }
+  ]
+}
