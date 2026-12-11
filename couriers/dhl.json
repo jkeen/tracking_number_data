@@ -12,7 +12,7 @@
           "modulo": 7
         }
       },
-      "tracking_url": "http://www.dhl.com/en/express/tracking.html?brand=DHL&AWB=%s",
+      "tracking_url": "https://www.dhl.com/en/express/tracking.html?AWB=%s",
       "test_numbers": {
         "valid": [
           "3318810025",
@@ -35,7 +35,7 @@
       "id": "dhl_express_piece_id",
       "regex": "\\s*(J[A-Z]{2,3})(?<SerialNumber>([0-9]\\s*){9,10})",
       "validation": {},
-      "tracking_url": "http://www.dhl.com/en/express/tracking.html?brand=DHL&AWB=%s",
+      "tracking_url": "https://www.dhl.com/en/express/tracking.html?AWB=%s",
       "test_numbers": {
         "valid": [
           "JJD0099999999",
@@ -51,7 +51,7 @@
       "id": "dhl_ecommerce",
       "regex": "(?:GM|LX|RX|UV|CN|SG|TH|IN|HK|MY)\\s*(?<SerialNumber>(?=[0-9A-Z\\s]{10,39}\\b)(?=[^0-9A-Z]*[0-9])[0-9A-Z\\s]{10,39})",
       "validation": {},
-      "tracking_url": "http://www.dhl.com/en/express/tracking.html?brand=DHL&AWB=%s",
+      "tracking_url": "https://www.dhl.com/en/express/tracking.html?AWB=%s",
       "test_numbers": {
         "valid": [
           "GM2951173225174494",
@@ -73,7 +73,7 @@
       "id": "dhl_ecommerce_14",
       "regex": "\\s*\\b(?<SerialNumber>(?:[0-9]\\s*){14})\\b",
       "validation": {},
-      "tracking_url": "http://www.dhl.com/en/express/tracking.html?brand=DHL&AWB=%s",
+      "tracking_url": "https://www.dhl.com/en/express/tracking.html?AWB=%s",
       "test_numbers": {
         "valid": [
           "60120172242323",

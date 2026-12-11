@@ -8,7 +8,7 @@
       "regex": [
         "\\s*G\\s*F\\s*U\\s*S\\s*(?<SerialNumber>([0-9]\\s*){14})\\s*"
       ],
-      "tracking_url": "https://www.gofoexpress.com/tracking.html?searchID=%s",
+      "tracking_url": "https://www.gofo.com/us/track?searchID=%s",
       "validation": {},
       "test_numbers": {
         "valid": [
