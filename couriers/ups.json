@@ -21,7 +21,7 @@
           "reverse": false
         }
       },
-      "tracking_url": "https://wwwapps.ups.com/WebTracking/track?track=yes&trackNums=%s",
+      "tracking_url": "https://www.ups.com/track?tracknum=%s",
       "additional": [
         {
           "name": "Service Type",
@@ -174,7 +174,7 @@
           ]
         }
       ],
-      "tracking_url": "https://wwwapps.ups.com/WebTracking/track?track=yes&trackNums=%s",
+      "tracking_url": "https://www.ups.com/track?tracknum=%s",
       "test_numbers": {
         "valid": [
           "K1506235620",

@@ -26,7 +26,7 @@
           "modulo2": 10
         }
       },
-      "tracking_url": "https://www.fedex.com/apps/fedextrack/?tracknumbers=%s",
+      "tracking_url": "https://www.fedex.com/fedextrack/?trknbr=%s",
       "test_numbers": {
         "valid": [
           "986578788855",
@@ -72,7 +72,7 @@
           "modulo2": 10
         }
       },
-      "tracking_url": "https://www.fedex.com/apps/fedextrack/?tracknumbers=%s",
+      "tracking_url": "https://www.fedex.com/fedextrack/?trknbr=%s",
       "test_numbers": {
         "valid": [
           "1001921334250001000300779017972697",
@@ -139,7 +139,7 @@
           "reverse": false
         }
       },
-      "tracking_url": "https://www.fedex.com/apps/fedextrack/?tracknumbers=%s",
+      "tracking_url": "https://www.fedex.com/fedextrack/?trknbr=%s",
       "test_numbers": {
         "valid": [
           "0414 4176 0228 964",
@@ -156,7 +156,7 @@
       "name": "FedEx Ground (SSCC-18)",
       "id": "fedex_ground_sscc_18",
       "regex": "\\s*(?<ShippingContainerType>([0-9]\\s*){2})(?<SerialNumber>([0-9]\\s*){15})(?<CheckDigit>[0-9]\\s*)",
-      "tracking_url": "https://www.fedex.com/apps/fedextrack/?tracknumbers=%s",
+      "tracking_url": "https://www.fedex.com/fedextrack/?trknbr=%s",
       "validation": {
         "checksum": {
           "name": "mod10",
@@ -222,7 +222,7 @@
           "reverse": false
         }
       },
-      "tracking_url": "https://www.fedex.com/apps/fedextrack/?tracknumbers=%s",
+      "tracking_url": "https://www.fedex.com/fedextrack/?trknbr=%s",
       "test_numbers": {
         "valid": [
           "9611020987654312345672",
@@ -272,7 +272,7 @@
           "modulo2": 10
         }
       },
-      "tracking_url": "https://www.fedex.com/apps/fedextrack/?tracknumbers=%s",
+      "tracking_url": "https://www.fedex.com/fedextrack/?trknbr=%s",
       "test_numbers": {
         "valid": [
           "9622001900000000000000776632517510",
