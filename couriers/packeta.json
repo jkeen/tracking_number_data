@@ -1,0 +1,30 @@
+{
+  "name": "Packeta",
+  "courier_code": "packeta",
+  "tracking_numbers": [
+    {
+      "name": "Packeta",
+      "id": "packeta",
+      "description": "Packeta (Zásilkovna) pickup point and home delivery parcels in Czechia, Slovakia, Hungary, Poland and Romania. The letter Z followed by ten digits, printed as Z 123 4567 890. There is no published check digit.",
+      "regex": [
+        "\\s*Z\\s*(?<SerialNumber>([0-9]\\s*){10})(?![0-9])\\s*"
+      ],
+      "validation": {},
+      "tracking_url": "https://tracking.packeta.com/en/?id=%s",
+      "test_numbers": {
+        "valid": [
+          "Z1234567890",
+          "Z 123 4567 890",
+          "Z0000000001",
+          " Z 1 2 3 4 5 6 7 8 9 0 "
+        ],
+        "invalid": [
+          "Z123456789",
+          "Z12345678901",
+          "1234567890",
+          "X1234567890"
+        ]
+      }
+    }
+  ]
+}
